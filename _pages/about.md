@@ -31,8 +31,8 @@ Welcome to my home page! My name is <strong> Maoguo Li 李茂国 </strong>(you c
 - *2026.05* The 7th Qingmei Forum【Third Prize】第七届新闻传播学研究生“青梅论坛”三等奖,华中科技大学
 - *2023.11* The 10th Jiangsu Postgraduate Academic Forum on Media Discipline【Second prize】江苏省第十届传媒学科研究生论坛二等奖,江苏省文学类研究生教育指导委员会
 - *2022.11* 内地-港澳残疾人事业高质量发展研讨会优秀奖,湖北省残疾人事业发展研究会
-- *2026.11* Merit Student(2025-2026) 三好学生,Huazhong University of Science and Technology.
-- *2024.06* Outstanding Graduate Award 优秀毕业研究生,Wuhan University of Technology.
+- *2026.11* Merit Student三好学生(2025-2026),Huazhong University of Science and Technology.
+- *2024.06* Outstanding Graduate Award优秀毕业研究生,Wuhan University of Technology.
   
 # 💻 Projects
 - *2025.12 - Present*, 国家社科基金重大项目：中美欧网民线上行为模式及其关键影响因素比较研究（编号：25&ZD288）【参与】在研
